@@ -4,6 +4,10 @@ Nesne Tabanlı Programlama vize ödevi. Node.js ve Express ile yazılmış, Mong
 **Ekle / Sil / Güncelle** (ve Listele) işlemlerini yapan bir web uygulaması.
 Veritabanı işlemleri resmi [`mongodb`](https://www.w3schools.com/nodejs/nodejs_mongodb.asp) sürücüsüyle yapılır.
 
+**Canlı site:** https://ogrenci-kayit-sistemi.onrender.com
+(Render ücretsiz planda çalışır; uzun süre açılmadıysa ilk yükleme 30–60 saniye sürebilir.)
+Veritabanı: MongoDB Atlas (ücretsiz M0 kümesi).
+
 ## Özellikler
 
 - Öğrenci **ekleme** (`insertOne`)
