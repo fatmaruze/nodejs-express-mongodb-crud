@@ -1,0 +1,14 @@
+# Render.com yayın ayarı (Blueprint). MONGODB_URI değeri Render panelinden girilir.
+services:
+  - type: web
+    name: ogrenci-kayit-sistemi
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/saglik
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: DB_NAME
+        value: okul

@@ -1,0 +1,21 @@
+{
+  "name": "nodejs-express-mongodb-crud",
+  "version": "1.0.0",
+  "description": "Node.js + Express + MongoDB ile Ekle-Sil-Güncelle (CRUD) uygulaması",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --watch --env-file-if-exists=.env server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}
